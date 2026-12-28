@@ -1,33 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="robots" content="noindex, nofollow">
-    <meta name="theme-color" content="#0b0d12">
-
-    <title>Under Construction</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#07070a">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Szymon Molicki — molicki.eu</title>
+  <meta name="description" content="Szymon Molicki. Informatics student at the Silesian University of Technology. Projects in AI, web development and games.">
+  <link rel="icon" href="./assets/orbita.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./objects.js"></script>
+  <script defer src="./space.js"></script>
+  <script defer src="./main.js"></script>
 </head>
 <body>
-    <main class="container">
-        <div class="status" aria-hidden="true">
-            <span class="status-dot"></span>
-            <span>Work in progress</span>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="orbit" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8">
+      <ellipse cx="16" cy="16" rx="14" ry="6" transform="rotate(-40 16 16)"/>
+      <ellipse cx="16" cy="16" rx="14" ry="6" transform="rotate(20 16 16)"/>
+      <ellipse cx="16" cy="16" rx="14" ry="6" transform="rotate(80 16 16)"/>
+    </symbol>
+    <symbol id="gh" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12 .5a11.8 11.8 0 0 0-3.73 23c.6.1.82-.25.82-.57v-2.2c-3.34.72-4.04-1.42-4.04-1.42-.54-1.38-1.34-1.75-1.34-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.84 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.96 0-1.31.47-2.39 1.24-3.23-.13-.3-.54-1.53.12-3.2 0 0 1.02-.33 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.56 3.3-1.23 3.3-1.23.66 1.67.25 2.9.12 3.2.77.84 1.24 1.92 1.24 3.23 0 4.63-2.81 5.65-5.49 5.95.43.37.82 1.1.82 2.24v3.24c0 .32.22.68.83.57A11.8 11.8 0 0 0 12 .5Z"/>
+    </symbol>
+    <symbol id="globe" viewBox="0 0 32 32">
+      <circle cx="16" cy="16" r="13"/><ellipse cx="16" cy="16" rx="6" ry="13"/>
+      <path d="M3 16h26M6 8.5Q16 13 26 8.5M6 23.5Q16 19 26 23.5"/>
+    </symbol>
+    <symbol id="network" viewBox="0 0 24 24" fill="currentColor">
+      <path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zm1.55 8.22v10.5h3.24V9.22zM6.17 4a1.87 1.87 0 1 0 0 3.74 1.87 1.87 0 0 0 0-3.74zm4.03 5.22v10.5h3.25v-5.2c0-1.42.27-2.6 1.97-2.6 1.65 0 1.7 1.54 1.7 2.7v5.1h3.24V14c0-2.84-.58-5.03-3.95-5.03a3.48 3.48 0 0 0-3.11 1.7h-.05V9.22z"/>
+    </symbol>
+    <symbol id="sat" viewBox="0 0 32 32">
+      <g transform="rotate(-37 16 16)">
+        <rect x="12" y="12" width="8" height="10" rx="1.5"/>
+        <path d="M1 13h8v8H1zM23 13h8v8h-8zM9 17h3m8 0h3m-7-5v-2m-5-5a5 5 0 0 0 10 0Zm5 0V2M14 24h4M5 13v8m22-8v8M1 17h8m14 0h8"/>
+      </g>
+    </symbol>
+    <symbol id="brackets" viewBox="0 0 32 32">
+      <path d="m10 9-7 7 7 7m12-14 7 7-7 7M19 5l-6 22"/>
+    </symbol>
+    <symbol id="ship" viewBox="0 0 32 32">
+      <path d="m3 20 4 6h16l6-6H3zm12 0V3l-9 14h9M18 5l8 12h-8zM4 29q3-2 6 0t6 0 6 0 6 0"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 32 32">
+      <rect x="3" y="6" width="26" height="20" rx="3"/><path d="m4 8 12 10L28 8M4 24l8-9m16 9-8-9"/>
+    </symbol>
+    <symbol id="car" viewBox="0 0 32 32">
+      <path d="m3 17 2.5-2.5L9 8h14l3.5 6.5L29 17v8h-5v-2H8v2H3zm2.5-2.5h21M7 18.5h3m12 0h3m-12 1h6M3 13h2m22 0h2"/>
+    </symbol>
+  </svg>
+
+  <div id="universe">
+    <canvas id="space" aria-hidden="true"></canvas>
+    <div class="vignette"></div>
+  </div>
+  <div class="page">
+    <header>
+      <a class="brand" href="#start" aria-label="molicki.eu" data-to="0">
+        <svg aria-hidden="true" viewBox="0 0 32 32"><use href="#orbit"/></svg>molicki<span>.</span>eu
+      </a>
+      <nav aria-label="Menu">
+        <button id="bio" aria-haspopup="dialog" data-pl="O mnie" data-en="About me" data-es="Sobre mí">About me</button>
+        <a class="social" href="https://github.com/SzymonMolicki" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg aria-hidden="true"><use href="#gh"/></svg><span>GitHub</span>
+        </a>
+        <a class="social" href="https://www.linkedin.com/in/szymon-molicki-a8119434a/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <svg aria-hidden="true"><use href="#network"/></svg><span>LinkedIn</span>
+        </a>
+        <div class="langs">
+          <button lang="en" aria-pressed="true" aria-label="English">EN</button><span>/</span>
+          <button lang="pl" aria-pressed="false" aria-label="Polski">PL</button><span>/</span>
+          <button lang="es" aria-pressed="false" aria-label="Español">ES</button>
         </div>
+      </nav>
+    </header>
 
-        <h1>Under Construction</h1>
-
-        <p>
-            This website is currently being built.<br>
-            Please check back soon.
-        </p>
-
-        <div class="line"></div>
-
-        <footer>© 2026</footer>
+    <main>
+      <button id="sculpture" aria-label="Scatter particles" aria-describedby="hint">
+        <span id="hint">
+          <svg aria-hidden="true" viewBox="0 0 28 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <ellipse cx="14" cy="10" rx="12" ry="5.2" transform="rotate(-22 14 10)"/>
+            <circle cx="14" cy="10" r="2" fill="currentColor"/><circle cx="5" cy="16" r="1" fill="currentColor"/>
+          </svg>
+          <span data-pl="Obróć lub kliknij" data-en="Drag or click" data-es="Arrastra o pulsa">Drag or click</span>
+        </span>
+      </button>
+      <article id="copy" aria-live="polite" aria-atomic="true">
+        <div class="eyebrow"><span aria-hidden="true"></span><span id="label">Hi, I’m</span></div>
+        <h1><span><b>Szymon</b></span><span><b>Molicki<i></i></b></span></h1>
+        <p id="description">I study Informatics at the Silesian University of Technology.</p>
+        <div class="actions">
+          <a id="action" href="#discerne">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+              <g id="dots"><circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/></g>
+              <use href="#gh" class="codeIcon"/>
+              <path class="playIcon" d="M5 4a1.3 1.3 0 0 1 2-1.1l14 8a1.3 1.3 0 0 1 0 2.2l-14 8A1.3 1.3 0 0 1 5 20Z"/>
+            </svg>
+            <span>Explore projects</span>
+          </a>
+          <a id="source" href="https://github.com/SzymonMolicki/discerne" target="_blank" rel="noopener noreferrer" hidden>
+            <svg aria-hidden="true"><use href="#gh"/></svg><span>Code</span>
+          </a>
+        </div>
+      </article>
     </main>
+    <footer>
+      <div class="project-menu">
+        <button id="backward" class="rail-arrow" aria-label="Previous projects" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <div class="rail" role="navigation" aria-label="Projects">
+          <button data-to="0" aria-current="page"><svg aria-hidden="true"><use href="#orbit"/></svg><span>Home</span></button>
+          <button data-to="1"><svg aria-hidden="true"><use href="#globe"/></svg><span>Discerne</span></button>
+          <button data-to="2"><svg aria-hidden="true"><use href="#sat"/></svg><span>Satellite</span></button>
+          <button data-to="3"><svg aria-hidden="true"><use href="#car"/></svg><span>Metrocars</span></button>
+          <button data-to="4"><svg aria-hidden="true"><use href="#brackets"/></svg><span>Emendator</span></button>
+          <button data-to="5"><svg aria-hidden="true"><use href="#ship"/></svg><span>High Seas</span></button>
+          <button data-to="6"><svg aria-hidden="true"><use href="#mail"/></svg><span>Spam Detection</span></button>
+          <i aria-hidden="true"></i>
+        </div>
+        <button id="forward" class="rail-arrow" aria-label="More projects" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="tools" data-wheel="Scroll">
+        <i class="wheel" aria-hidden="true"></i>
+        <button id="pause" aria-label="Pause animation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="stop" d="M9 5v14m6-14v14"/><path class="play" d="m8 5 11 7-11 7z"/></svg>
+        </button>
+        <button id="expand" aria-label="Hide text">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path class="open" d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+            <path class="close" d="M3 9h6V3m6 0v6h6m0 6h-6v6m-6 0v-6H3"/>
+          </svg>
+        </button>
+      </div>
+    </footer>
+  </div>
+  <dialog aria-labelledby="me">
+    <div>
+      <button class="dismiss" aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14m0-14L5 19"/></svg></button>
+      <svg class="symbol" aria-hidden="true" viewBox="0 0 32 32"><use href="#orbit"/></svg>
+      <h2 id="me">Szymon Molicki</h2>
+      <p data-pl="Jestem studentem informatyki na Politechnice Śląskiej. Tworzę aplikacje internetowe i gry." data-en="I’m an Informatics student at the Silesian University of Technology. I build web apps and games." data-es="Soy estudiante de Informática en la Universidad Tecnológica de Silesia. Desarrollo aplicaciones web y videojuegos.">I’m an Informatics student at the Silesian University of Technology. I build web apps and games.</p>
+      <p data-pl="Interesuję się dronami, sztuczną inteligencją, drukiem 3D i historią." data-en="I’m interested in drones, artificial intelligence, 3D printing and history." data-es="Me interesan los drones, la inteligencia artificial, la impresión 3D y la historia.">I’m interested in drones, artificial intelligence, 3D printing and history.</p>
+      <div class="profiles">
+        <a href="https://github.com/SzymonMolicki" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#gh"/></svg>GitHub</a>
+        <a href="https://www.linkedin.com/in/szymon-molicki-a8119434a/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#network"/></svg>LinkedIn</a>
+      </div>
+    </div>
+  </dialog>
+  <noscript><style>#sculpture,.rail,button,.langs,#action{display:none!important}</style></noscript>
 </body>
 </html>
